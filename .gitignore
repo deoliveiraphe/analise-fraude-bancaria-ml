@@ -127,3 +127,9 @@ Thumbs.db
 # Temporary files
 *.tmp
 *.temp
+
+# Segurança e sistema (padronização)
+.env.local
+.env.*.local
+*.pem
+*.key

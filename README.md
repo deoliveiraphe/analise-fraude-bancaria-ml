@@ -1,4 +1,4 @@
-# 🏦 Detecção de Fraudes Bancárias com Machine Learning
+# Análise de Fraude Bancária com Machine Learning
 
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1.3+-orange.svg)](https://scikit-learn.org/)
@@ -16,7 +16,7 @@ Este projeto implementa um **sistema de detecção de fraudes bancárias** utili
 
 ## 🔍 Dataset Utilizado
 
-- **Dataset:** [Análise de Padrões e Detecção de Fraudes (Kagle)](https://www.kaggle.com/datasets/luisfernandolfss/bank-transactions-data-2)
+- **Dataset:** [Análise de Padrões e Detecção de Fraudes (Kaggle)](https://www.kaggle.com/datasets/luisfernandolfss/bank-transactions-data-2)
 - **Tamanho:** 10.000 transações bancárias sintéticas
 - **Features:** 15 variáveis incluindo valor da transação, idade do cliente, saldo da conta, canal de atendimento, etc.
 - **Formato:** CSV com dados limpos e estruturados
@@ -142,7 +142,7 @@ git
 
 ```bash
 # Clone o repositório
-git clone https://github.com/pholiveira3/analise-fraude-bancaria-ml.git
+git clone https://github.com/deoliveiraphe/analise-fraude-bancaria-ml.git
 cd analise-fraude-bancaria-ml
 
 # Instale as dependências
@@ -270,14 +270,18 @@ print(f"Score de Risco: {risk_score:.1f}")
 
 ---
 
-## 👤 Autor
+---
 
-**Pedro Henrique Oliveira**
+## Fluxo de Branches
 
-- GitHub: [@pholiveira3](https://github.com/deoliveiraphe)
-- LinkedIn: [Pedro Henrique de Oliveira](https://www.linkedin.com/in/pedro-oliveira-270a34131/)
-- Email: ph.oliveira013@gmail.com
+Este repositório adota o fluxo padrão com branches protegidas:
 
-**⭐ Se este projeto foi útil para você, considere dar uma estrela!**
+- **`main`** — versão estável / produção (protegida contra push direto e force-push)
+- **`dev`** — branch de integração e desenvolvimento contínuo (protegida)
+- **`feat/*`**, **`fix/*`**, **`docs/*`**, **`chore/*`** — branches de trabalho criadas a partir de `dev` e integradas via Pull Request
 
-_Projeto desenvolvido para demonstrar habilidades em Data Science e Machine Learning_
+---
+
+## Licença
+
+Distribuído sob a licença **MIT**. Consulte o arquivo [LICENSE](LICENSE) para mais detalhes.
